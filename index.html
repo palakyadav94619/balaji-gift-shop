@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Balaji Gift & Home Decor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">
+            Balaji <span>Gift & Home Decor</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gifts">Gifts</a>
+            <a href="#home-decor">Home Decor</a>
+            <a href="#kids-toys">Kids' Toys</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+
+    <!-- Professional Home Banner -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">WELCOME TO BALAJI GIFT & HOME DECOR</p>
+
+            <h1>Make Every Moment Special</h1>
+
+            <p>
+                Discover beautiful gifts, charming toys and
+                elegant home decor for every special occasion.
+            </p>
+
+            <a href="#categories" class="btn">
+                Explore Our Collection →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=900" alt="Beautiful wrapped gifts">
+        </div>
+
+    </section>
+    <!-- Product Search Section -->
+    <section class="search-section">
+
+        <h2>Find Your Perfect Gift</h2>
+
+        <input type="text" id="searchInput" placeholder="Search gifts, toys, home decor...">
+
+        <p id="searchMessage"></p>
+
+    </section>
+    <!-- Category Filter -->
+
+    <div class="filter-buttons">
+
+        <button onclick="filterProducts('all')">All</button>
+
+        <button onclick="filterProducts('gifts')">Gifts</button>
+
+        <button onclick="filterProducts('home-decor')">Home Decor</button>
+
+        <button onclick="filterProducts('kids-toys')">Kids' Toys</button>
+
+    </div>
+
+
+    <!-- Categories Section -->
+    <!-- Gifts Section -->
+    <section class="category-section" id="gifts">
+        <h2>Beautiful Gifts</h2>
+        <p>Find the perfect gift for your loved ones.</p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500" alt="Gift Box">
+                <h3>Beautiful Gift Box</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500" alt="Gift Hamper">
+                <h3>Birthday Gift Hamper</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=500" alt="Photo Frame">
+                <h3>Decorative Photo Frame</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=500" alt="Special Gift">
+                <h3>Special Occasion Gift</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- Home Decor Section -->
+    <section class="category-section" id="home-decor">
+        <h2>Home Decor Collection</h2>
+        <p>Make your home more beautiful.</p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=500"
+                    alt="Decorative Showpiece">
+                <h3>Decorative Showpiece</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="Artificial Flowers">
+                <h3>Artificial Flowers</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500" alt="Wall Clock">
+                <h3>Decorative Wall Clock</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Home Decoration">
+                <h3>Home Decoration Item</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- Kids Toys Section -->
+    <section class="category-section" id="kids-toys">
+        <h2>Kids' Toys Collection</h2>
+        <p>Fun and exciting toys for children up to 10 years.</p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1535572290543-960a8046f5af?w=500" alt="Teddy Bear">
+                <h3>Soft Teddy Bear</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=500" alt="Toy Car">
+                <h3>Colorful Toy Car</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500" alt="Kids Doll">
+                <h3>Beautiful Kids Doll</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500" alt="Educational Toy">
+                <h3>Educational Toy</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Product Gallery -->
+    <section class="products" id="products">
+
+        <h2>Our Popular Products</h2>
+
+        <p class="subtitle">
+            Explore our beautiful collection.
+        </p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500" alt="Gift Box">
+                <h3>Beautiful Gift Box</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500" alt="Wall Clock">
+                <h3>Decorative Wall Clock</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/941290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="Flowers">
+                <h3>Artificial Flower Decor</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=500" alt="Home Decor">
+                <h3>Home Decor Showpiece</h3>
+                <p>Contact for Price</p>
+                <a href="https://wa.me/9414290027" class="enquiry-btn" target="_blank">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Gifts Section -->
+    <section class="category-section" id="gifts">
+        <h2>Beautiful Gifts</h2>
+        <p>Find the perfect gift for your loved ones.</p>
+    </section>
+
+    <!-- Home Decor Section -->
+    <section class="category-section" id="home-decor">
+        <h2>Home Decor Collection</h2>
+        <p>Make your home more beautiful with our collection.</p>
+    </section>
+
+    <!-- Kids Toys Section -->
+    <section class="category-section" id="kids-toys">
+        <h2>Kids' Toys Collection</h2>
+        <p>Explore fun and exciting toys for children up to 10 years.</p>
+    </section>
+
+    <section class="why-choose-us">
+        <h2>Why Choose Us?</h2>
+        <p class="why-subtitle">Making every occasion more special with beautiful products.</p>
+
+        <div class="features-container">
+
+            <div class="feature-card">
+                <h3>🎁 Beautiful Gifts</h3>
+                <p>Explore lovely gifts for birthdays and special occasions.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🏠 Home Decoration</h3>
+                <p>Make your home look beautiful with decorative items.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧸 Kids' Collection</h3>
+                <p>Fun and exciting toys for children up to 10 years.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💬 Easy Enquiry</h3>
+                <p>Contact us easily through WhatsApp for product details.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Our Shop</h2>
+        <p>
+            Welcome to Balaji Gift & Home Decor.
+            We offer beautiful gifts and home decor
+            collections to make your special moments
+            more memorable.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Visit Balaji Gift & Home Decor</h2>
+
+        <p>We are happy to help you find the perfect gift!</p>
+
+        <div class="contact-details">
+
+            <p><strong>Shop Name:</strong> Balaji Gift & Home Decor</p>
+
+            <p><strong>Phone:</strong> +91 9414290027</p>
+
+            <p><strong>Address:</strong> 306,Gandhi Nagar(Mallatalai), Udaipur, Rajasthan</p>
+
+            <a href="https://wa.me/919414290027" target="_blank" class="whatsapp-btn">
+                Contact Us on WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 Balaji Gift & Home Decor. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+</body>
+
+</html>
